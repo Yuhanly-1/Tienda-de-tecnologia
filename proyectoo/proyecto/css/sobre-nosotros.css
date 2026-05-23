@@ -1,0 +1,60 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.who-we-are-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.who-we-are-image {
+    width: 30%;
+    border-radius: 10px;
+}
+
+.who-we-are-content {
+    width: 50%;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+.who-we-are-content p {
+    color: black;
+}
+.who-we-are-content h2 {
+    color: rgb(46, 188, 249);
+}
+
+.who-we-are-content h1 {
+    color: rgb(46, 188, 249);
+}
+
+.who-we-are-content p {
+    margin-bottom: 15px;
+}
+
+.who-we-are-content h2 {
+    margin-top: 20px;
+}
+
+@media only screen and (max-width: 768px) {
+    .who-we-are-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .who-we-are-image {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .who-we-are-content {
+        width: 100%;
+        margin-left: 0;
+    }
+}

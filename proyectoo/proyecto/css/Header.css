@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #2f6ca8;
+    color: #ECF0F1;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+encabezado {
+    background-color: #0d457c;
+    color: #ECF0F1;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+boton:hover, boton2:hover {
+    background-color: #ffffff; /* Color del fondo */
+    color: #000000; /* Color del texto */
+    border-radius: 20px 20px;
+}
+
+.logo {
+    width: 60px; 
+    height: auto; 
+    margin-right: 10px; 
+    border-radius: 10px 10px;
+}
+
+a.NomEmpresa {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.NomEmpresa {
+    font-size: larger;
+    font-weight: bold;
+}
+
+.NomEmpresa:hover {
+    color: #1784ff;
+}
+
+#search-bar-container {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    margin-left: 10px;
+}
+
+#search-label {
+    margin-right: 10px;
+    color: #fff;
+}
+
+#search-bar {
+    padding: 10px;
+    border: none;
+    border-radius: 25px; 
+    background-color: #fff;
+    color: #2f6ca8;
+    outline: none;
+    width: 200px; 
+    transition: width 0.3s ease-in-out;
+}
+
+#search-bar::placeholder {
+    color: #2f6ca8;
+}
+
+#search-bar:focus {
+    width: 250px;
+    box-shadow: 0 0 10px rgba(47, 108, 168, 0.7);
+}
+
+
+.menu-container {
+    display: flex;
+    align-items: center;
+}
+
+boton {
+    margin-right: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff; /* Color del texto */
+}
+
+#favorite-btn {
+    color: #fff;
+}
+
+#carrito-btn {
+    color: #fff;
+}
+
+#account-btn {
+    color: #fff;
+    position: relative;
+}
+
+#account-btn:hover+#submenu {
+    display: block;
+}
+
+
+encabezado2 {
+    background-color: #ffffff;
+    color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+a {
+    text-decoration: none; /* Elimina la línea debajo del enlace */
+}
+
+
+.menu-container2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+boton2 {
+    padding: 5px;
+    border: none; 
+    border-radius: 5px;
+    cursor: pointer;
+    color: #000000;
+    text-align: center;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+
+}
+
+boton2:hover {
+    color: #1784ff; 
+}
+
+#favorite-btn:hover,
+#account-btn:hover,
+#sobre-nosotros-btn:hover,
+#contacto-btn:hover,
+#productos-btn:hover,
+#Carrito-btn:hover,
+#carrito-btn:hover {
+    color: #1784ff; 
+}
+
+#account-dropdown {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+#account-dropdown a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+#account-dropdown a:hover {
+    background-color: #f1f1f1;
+}
+
+
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 0.8em;
+    }
+
+    encabezado, encabezado2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo {
+        width: 50px;
+        margin-bottom: 10px;
+    }
+
+    a.NomEmpresa, .menu-container, .menu-container2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #search-bar {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .menu-container, .menu-container2 {
+        margin-top: 10px;
+    }
+
+    boton, boton2 {
+        margin-bottom: 10px;
+    }
+}

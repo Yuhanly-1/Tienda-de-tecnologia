@@ -1,0 +1,88 @@
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.pie-pagina {
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    margin-top: auto;
+    justify-content: space-around;
+    background-color: black;
+}
+
+.secciones {
+    width: 20%;
+    text-align: center;
+}
+
+.secciones h1 {
+    margin-bottom: 10px;
+}
+
+.secciones ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.secciones li {
+    margin-bottom: 5px;
+}
+
+.secciones a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.secciones a:hover {
+    color: #ccc;
+}
+
+.derechos {
+    width: 20%;
+    text-align: center;
+}
+
+.derechos p {
+    margin-top: 20px;
+}
+.overlay2 button {
+    /* ... */
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%); 
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 0.8em;
+    }
+
+    .pie-pagina {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .secciones, .derechos {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .overlay2 button {
+        bottom: 10px;
+    }
+}

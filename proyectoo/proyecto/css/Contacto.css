@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #34495E;
+    color: #ECF0F1;
+    line-height: 1.6;
+}
+
+
+.cabecera {
+    width: 100%;
+    height: 80vh;
+    background: linear-gradient(70deg, rgba(44, 44, 44, 0.575), rgba(0, 0, 0, 0.664)),
+        url(https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg?auto=compress&cs=tinysrgb&w=600);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.cabecera h2 {
+    color: white;
+    font-size: 50px;
+}
+
+.cabecera p {
+    color: white;
+    font-size: 18px;
+}
+
+.cabecera a {
+    text-decoration: none;
+    color: whitesmoke;
+    padding: 20px 80px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(20, 43, 85);
+    border-radius: 40px;
+}
+
+.Contacto-header {
+    background: rgb(20, 43, 85);
+    display : flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 20px;
+    transition: all ease 300ms;
+}
+
+.redes a:hover {
+    transform: scale(1.2);
+}
+
+.imagen-redes {
+    width: 40px;
+    height: auto;
+}
+
+hr {
+    width: 40%;
+    display: block;
+    border: 2px solid;
+    border-color: #fff;
+}
+
+button {
+    width: 20%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+section {
+    padding: 40px 45px;
+}
+
+section > h1 {
+    text-align: center;
+    font-size: 40px;
+}
+
+section > iframe {
+    display: block;
+    margin: 10px auto;
+}
+
+section > textarea {
+    display: block;
+    margin: 10px auto;
+    width: 60%;
+    height: 200px;
+    padding: 10px;
+    border: 2px #000000 solid;
+    border-radius: 10px;
+    outline: none;
+    background-color: #2a5279;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    font-size: 15px;
+}
+
+.Boton-enviar {
+    width: 20%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: auto 40%;
+    background: rgb(20, 43, 85);
+    border: 2px #000000 solid;
+    color: #807f7fca;
+}
+
+.mensaje {
+    width: 40%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+
+}
+
+.rs {
+    background: rgb(20, 43, 85);
+    display : flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.opinion {
+    background: rgb(20, 43, 85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.opinion h3 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.opinion .nombre-email input {
+
+    padding: 10px;
+    box-sizing: border-box;
+    flex-basis: calc(50% - 30px);
+    background-color: #2a5279;
+    color: #ECF0F1;
+    border-radius: 10px;
+    border: 2px solid #000000;
+    margin-right: 50px; 
+
+}
+.opinion .nombre-email {
+    display: flex;
+    gap: 40px;
+    flex-wrap: nowrap;
+}
+
+.opinion .opinion-textarea {
+   
+    width: 1000px;
+    height: 400px;
+    padding: 10px;
+    border: 2px #000000 solid;
+    border-radius: 10px;
+    outline: none;
+    background-color: #2a5279;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    border-radius: 10px;
+    color: #ECF0F1;
+    resize: none; 
+}
